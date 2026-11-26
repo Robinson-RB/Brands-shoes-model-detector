@@ -1,7 +1,35 @@
-# Shoe Brand Scanner
+# Shoe Brand Detector
 
 A YOLOv8-based detector for 10 running-shoe brands:
-361, Adidas, Anta, ASICS, Erke, Li-Ning, New Balance, Nike, Saucony, and Xtep.
+**361, Adidas, Anta, ASICS, Erke, Li-Ning, New Balance, Nike, Saucony, and Xtep.**
+
+> Upload a shoe photo and the model draws a bounding box around it and predicts the brand.
+
+---
+
+## ⚠️ Dataset Setup (Required before training)
+
+The dataset is **not included** in this repository. Download it from Zenodo:
+
+👉 **[MSBD: Marathon Shoe Brand Dataset for YOLOv8-based Detection](https://zenodo.org/records/21398772)**
+
+After downloading, extract it so your folder structure looks like this:
+
+```text
+MSBD_Dataset/
+  images/
+    train/
+    val/
+  labels/
+    train/
+    val/
+```
+
+Place the `MSBD_Dataset/` folder in the **root of this project** (same level as `train.py`).
+
+> The dataset contains labeled bounding boxes for 10 shoe brands, ready for YOLOv8 training.
+
+---
 
 ## Setup
 
