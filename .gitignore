@@ -1,7 +1,5 @@
 __pycache__/
 .venv/
-runs/
 predictions/
-*.pt
 MSBD_Dataset/
-runs/
+.gitignore
